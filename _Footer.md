@@ -1,0 +1,1 @@
+Released under the MIT License · © 2026 Dus Mamud · A [Dusrel](https://dusrel.com) project · The HEIC engine (libheif/libde265) is LGPL-3.0, fenced to `@dusrel/image-heic` · [Docs](https://dusmamud.github.io/dusrel-image/) · [Playground](https://dusmamud.github.io/dusrel-image/playground/)
